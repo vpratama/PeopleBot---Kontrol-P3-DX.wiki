@@ -1,0 +1,1 @@
+Dokumen ini menjelaskan arsitektur, fitur, dan panduan penggunaan untuk script utama kontrol robot Pioneer 3-DX (p3dx_control_python3.py). Script ini bertanggung jawab untuk menerima perintah kecepatan, mengatur pergerakan motor, menerapkan logika pengereman adaptif, dan berkomunikasi dengan RabbitMQ.
